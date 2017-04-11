@@ -18,4 +18,9 @@ On Twitter: https://twitter.com/JamsCenter360
 ## Thetas
 App & Tools https://theta360.com/fr/support/download/   
 Theta+ https://play.google.com/store/apps/details?id=com.thetaplus&hl=en   
+
+## Panono 
+Tools https://www.panono.com/fr/download-center/tools/overview    
+
+
  
