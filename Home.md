@@ -10,3 +10,11 @@ https://www.facebook.com/streeeloi
 Panono: https://cloud.panono.com/u/JamsCenter/all/overview  
 ThetaS: https://theta360.com/users/84707#   
 On Twitter: https://twitter.com/JamsCenter360   
+
+
+
+# Software
+
+## Thetas
+App & Tools https://theta360.com/fr/support/download/   
+Theta+ https://play.google.com/store/apps/details?id=com.theta&hl=en   
