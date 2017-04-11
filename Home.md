@@ -4,3 +4,9 @@ http://www.patreon.com/2AM/
 
 If you thing I should change something or to improve some part, feel free to contact me:   
 https://www.facebook.com/streeeloi   
+
+# Some of my works
+
+Panono: https://cloud.panono.com/u/JamsCenter/all/overview  
+ThetaS: https://theta360.com/users/84707#
+On Twitter: https://twitter.com/JamsCenter360
