@@ -1,0 +1,6 @@
+This git workshop will give you tips & tricks of how to use a 360 camera as a new user.   
+If you find this useful, help me to improve my work on Patreon:   
+http://www.patreon.com/2AM/   
+
+If you thing I should change something or to improve some part, feel free to contact me:   
+https://www.facebook.com/streeeloi   
