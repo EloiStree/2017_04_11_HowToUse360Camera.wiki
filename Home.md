@@ -9,12 +9,18 @@ https://www.facebook.com/streeeloi
  https://goo.gl/84F25y
 
 ## Photography
-Exposure Time: 8s-2s > 1s-1/60s > 1/60 à 1/8000
-ISO: 100 - 1600
-White Balance: Oustide, Inside, Light type
-HDR : Average of exposure time
+Exposure Time: 8s-2s > 1s-1/60s > 1/60 à 1/8000     
+ISO: 100 - 1600   
+White Balance: Oustide, Inside, Light type   
+HDR : Average of exposure time  
 
-
+#Camera on market
+Theta S (wearable)   
+Gear 360 (live, 2k)   
+Panono (16ko)   
+Orah (live)   
+   
+More here: https://www.wareable.com/cameras/best-360-degree-cameras    
 
 
 # Some of my works
@@ -36,8 +42,8 @@ Theta+ https://play.google.com/store/apps/details?id=com.thetaplus&hl=en
 Tools https://www.panono.com/fr/download-center/tools/overview    
 
 ## Android  
-Cardboard 360   
-Samsung 360  
+Cardboard 360   https://play.google.com/store/apps/details?id=com.google.vr.cyclops&hl=en   
+Samsung 360  https://www.youtube.com/watch?v=CFtp1OOKANE   
 ## Web   
 http://ggnome.com/pano2vr   
 
@@ -72,6 +78,7 @@ Hackathon ugly logo https://twitter.com/JamsCenter/status/821534466711625728
 Unity good logo https://twitter.com/JamsCenter360/status/738419078398906369  
 https://www.360cities.net/image/there-is-no-place-like-home
 ![](https://scontent-amt2-1.xx.fbcdn.net/v/t1.0-9/946137_10208715743120638_6698448881601349194_n.jpg?oh=a0430fe93cff24ea2cf7b6f5ecd9ca80&oe=5996C1B4)
+
 #### Fun
 https://theta360.com/s/shOJsjcZw1ulcwABmmQwY1BJo
 https://theta360.com/s/s4vZghjBYO6fHpYZViHgl5QPI
@@ -86,4 +93,6 @@ What to knew about 360 https://www.youtube.com/edit?o=U&video_id=NRQOaW1rAKM
 ## Tips & Tricks
 Inject Meta Data: https://support.google.com/youtube/answer/6178631?hl=en  
 
+## Tutorials
+http://fieldguide.gizmodo.com/how-to-shoot-360-degree-photos-with-your-smartphone-1783077083
 
