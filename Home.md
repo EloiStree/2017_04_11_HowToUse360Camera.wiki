@@ -62,5 +62,12 @@ Tweet MoleenGeek https://twitter.com/JamsCenter/status/821534466711625728
 Hackathon ugly logo https://twitter.com/JamsCenter/status/821534466711625728   
 Unity good logo https://twitter.com/JamsCenter360/status/738419078398906369  
 
+#### Fun
+https://theta360.com/s/shOJsjcZw1ulcwABmmQwY1BJo
+https://theta360.com/s/s4vZghjBYO6fHpYZViHgl5QPI
+![](https://pbs.twimg.com/media/CpGPpIuWYAAr3iI.jpg:large)
+
 ### Conference   
 What to knew about 360 https://www.youtube.com/edit?o=U&video_id=NRQOaW1rAKM    
+
+
