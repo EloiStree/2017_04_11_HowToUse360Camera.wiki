@@ -23,19 +23,28 @@ Theta+ https://play.google.com/store/apps/details?id=com.thetaplus&hl=en
 ## Panono 
 Tools https://www.panono.com/fr/download-center/tools/overview    
 
-## Android
-Cardboard 360 
-Samsung 360
-## Web
-http://ggnome.com/pano2vr
+## Android  
+Cardboard 360   
+Samsung 360  
+## Web   
+http://ggnome.com/pano2vr   
 
 
-## Example
-Pano2VR http://ggnome.com/pano2vr/examples   
-Painting Jam https://theta360.com/s/bhHM3Lg2Obpic08r3XMtDdhIG
+## Example   
+Pano2VR http://ggnome.com/pano2vr/examples      
+Painting Jam https://theta360.com/s/bhHM3Lg2Obpic08r3XMtDdhIG    
 
-###Video
-Brusee https://www.youtube.com/watch?v=4rzBnHETCs4
-VR Lab https://www.youtube.com/watch?v=6cimS8eXMRE
-Brotaru https://www.youtube.com/watch?v=DcsbhyV1YmM
-   
+###Video   
+#### Time Lapse   
+Brusee https://www.youtube.com/watch?v=4rzBnHETCs4   
+VR Lab https://www.youtube.com/watch?v=6cimS8eXMRE   
+Brotaru https://www.youtube.com/watch?v=DcsbhyV1YmM   
+#### Others    
+MoleenGeek Visit  https://www.youtube.com/edit?o=U&video_id=biY1w4ISHW4   
+Building Visit https://www.youtube.com/edit?o=U&video_id=6z3KBJP6QLQ   
+Ramon Studio Test https://www.youtube.com/edit?o=U&video_id=UxT1Nce5HI4   
+Theater try https://www.youtube.com/edit?o=U&video_id=irWMhlxnETs   
+
+
+### Conference   
+What to knew about 360 https://www.youtube.com/edit?o=U&video_id=NRQOaW1rAKM    
