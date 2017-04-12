@@ -39,6 +39,7 @@ Painting Jam https://theta360.com/s/bhHM3Lg2Obpic08r3XMtDdhIG
 V-360 Fighting https://www.facebook.com/zoov360/videos/1667958176753767/  
 
 ###Video   
+
 #### Time Lapse   
 Brusee https://www.youtube.com/watch?v=4rzBnHETCs4   
 VR Lab https://www.youtube.com/watch?v=6cimS8eXMRE   
@@ -49,7 +50,17 @@ Building Visit https://www.youtube.com/edit?o=U&video_id=6z3KBJP6QLQ
 Ramon Studio Test https://www.youtube.com/edit?o=U&video_id=UxT1Nce5HI4   
 Theater try https://www.youtube.com/edit?o=U&video_id=irWMhlxnETs   
 Music Concert https://www.youtube.com/watch?v=CWXVgrm56Gs   
+Cinema 360 https://youtu.be/e8AWBBA16wc  
 
+### Photo
+
+BIFFF Bar https://cloud.panono.com/p/ZME6KOEBvmBA  
+BIFFF Cine 1 https://cloud.panono.com/p/Ve3QAuVSDjf8   
+BIFFF Entrance https://cloud.panono.com/p/C7W69A6pbVKz
+Good light https://cloud.panono.com/p/P96kGL2TGCX8
+Tweet MoleenGeek https://twitter.com/JamsCenter/status/821534466711625728  
+Hackathon ugly logo https://twitter.com/JamsCenter/status/821534466711625728   
+Unity good logo https://twitter.com/JamsCenter360/status/738419078398906369  
 
 ### Conference   
 What to knew about 360 https://www.youtube.com/edit?o=U&video_id=NRQOaW1rAKM    
