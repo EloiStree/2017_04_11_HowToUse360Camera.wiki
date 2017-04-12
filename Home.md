@@ -8,6 +8,15 @@ https://www.facebook.com/streeeloi
 # Good To know
  https://goo.gl/84F25y
 
+## Photography
+Exposure Time: 8s-2s > 1s-1/60s > 1/60 à 1/8000
+ISO: 100 - 1600
+White Balance: Oustide, Inside, Light type
+HDR : Average of exposure time
+
+
+
+
 # Some of my works
 
 Panono: https://cloud.panono.com/u/JamsCenter/all/overview  
@@ -61,13 +70,20 @@ Good light https://cloud.panono.com/p/P96kGL2TGCX8
 Tweet MoleenGeek https://twitter.com/JamsCenter/status/821534466711625728  
 Hackathon ugly logo https://twitter.com/JamsCenter/status/821534466711625728   
 Unity good logo https://twitter.com/JamsCenter360/status/738419078398906369  
-
+https://www.360cities.net/image/there-is-no-place-like-home
+![](https://scontent-amt2-1.xx.fbcdn.net/v/t1.0-9/946137_10208715743120638_6698448881601349194_n.jpg?oh=a0430fe93cff24ea2cf7b6f5ecd9ca80&oe=5996C1B4)
 #### Fun
 https://theta360.com/s/shOJsjcZw1ulcwABmmQwY1BJo
 https://theta360.com/s/s4vZghjBYO6fHpYZViHgl5QPI
 ![](https://pbs.twimg.com/media/CpGPpIuWYAAr3iI.jpg:large)
+![](https://scontent-amt2-1.xx.fbcdn.net/v/t1.0-9/13892136_10210320266672724_8797675156596473187_n.jpg?oh=d84f33c17194f65c9d59c7f42e3014e4&oe=59533D84)
+
 
 ### Conference   
 What to knew about 360 https://www.youtube.com/edit?o=U&video_id=NRQOaW1rAKM    
+
+
+## Tips & Tricks
+Inject Meta Data: https://support.google.com/youtube/answer/6178631?hl=en  
 
 
