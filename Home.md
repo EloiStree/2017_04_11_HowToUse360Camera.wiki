@@ -6,7 +6,10 @@ If you thing I should change something or to improve some part, feel free to con
 https://www.facebook.com/streeeloi   
 
 # Good To know
- https://goo.gl/84F25y
+What is VR https://goo.gl/84F25y   
+Elixir : https://play.google.com/store/apps/details?id=com.bartat.android.elixir&hl=en
+![](https://lh4.ggpht.com/V1WGcHFy02TyOiRroXbKft2YhLe7v4DP_5Ljy62vj7Cu_uUKdX_AP0QeZJd4S5QPmA=w300)
+
 
 ## Photography
 Exposure Time: 8s-2s > 1s-1/60s > 1/60 à 1/8000     
