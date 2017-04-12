@@ -5,6 +5,8 @@ http://www.patreon.com/2AM/
 If you thing I should change something or to improve some part, feel free to contact me:   
 https://www.facebook.com/streeeloi   
 
+**/!\ This page is a "Work in progress" draft**
+
 #Past Workshop   
 12th April 2017, MoleenGeek: https://cloud.panono.com/p/D5AoxDeLRZ30   
 
