@@ -5,6 +5,9 @@ http://www.patreon.com/2AM/
 If you thing I should change something or to improve some part, feel free to contact me:   
 https://www.facebook.com/streeeloi   
 
+# Good To know
+ https://goo.gl/84F25y
+
 # Some of my works
 
 Panono: https://cloud.panono.com/u/JamsCenter/all/overview  
@@ -32,7 +35,8 @@ http://ggnome.com/pano2vr
 
 ## Example   
 Pano2VR http://ggnome.com/pano2vr/examples      
-Painting Jam https://theta360.com/s/bhHM3Lg2Obpic08r3XMtDdhIG    
+Painting Jam https://theta360.com/s/bhHM3Lg2Obpic08r3XMtDdhIG   
+V-360 Fighting https://www.facebook.com/zoov360/videos/1667958176753767/  
 
 ###Video   
 #### Time Lapse   
