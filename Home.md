@@ -58,7 +58,7 @@ Pano2VR http://ggnome.com/pano2vr/examples
 Painting Jam https://theta360.com/s/bhHM3Lg2Obpic08r3XMtDdhIG   
 V-360 Fighting https://www.facebook.com/zoov360/videos/1667958176753767/  
 
-###Video   
+### Video   
 
 #### Time Lapse   
 Brusee https://www.youtube.com/watch?v=4rzBnHETCs4   
