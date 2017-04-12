@@ -5,6 +5,9 @@ http://www.patreon.com/2AM/
 If you thing I should change something or to improve some part, feel free to contact me:   
 https://www.facebook.com/streeeloi   
 
+#Past Workshop   
+12th April 2017, MoleenGeek: https://cloud.panono.com/p/D5AoxDeLRZ30   
+
 # Good To know
 What is VR https://goo.gl/84F25y   
 Elixir : https://play.google.com/store/apps/details?id=com.bartat.android.elixir&hl=en
