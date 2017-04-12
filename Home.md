@@ -13,6 +13,8 @@ Exposure Time: 8s-2s > 1s-1/60s > 1/60 à 1/8000
 ISO: 100 - 1600   
 White Balance: Oustide, Inside, Light type   
 HDR : Average of exposure time  
+"Focal": Photo Blur
+
 
 #Camera on market
 Theta S (wearable)   
