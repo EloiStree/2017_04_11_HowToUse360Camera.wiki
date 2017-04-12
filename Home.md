@@ -7,7 +7,7 @@ https://www.facebook.com/streeeloi
 
 **/!\ This page is a "Work in progress" draft**
 
-#Past Workshop   
+# Past Workshop   
 12th April 2017, MoleenGeek: https://cloud.panono.com/p/D5AoxDeLRZ30   
 
 # Good To know
