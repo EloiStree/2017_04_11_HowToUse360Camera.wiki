@@ -113,6 +113,7 @@ Inject Meta Data: https://support.google.com/youtube/answer/6178631?hl=en
 http://fieldguide.gizmodo.com/how-to-shoot-360-degree-photos-with-your-smartphone-1783077083
 https://www.youtube.com/watch?v=CFtp1OOKANE
 
+https://docs.google.com/document/d/1VlPIDuSYuhHyeumdW3bCyO9eFvuHBvLrZyVneDaeVFQ/edit#heading=h.gys81yuucbiu
 
 ## Photoshop Plug-in
 http://www.flamingpear.com/flexify-2.html    
