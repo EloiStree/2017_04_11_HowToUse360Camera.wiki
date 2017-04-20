@@ -17,7 +17,8 @@ https://www.facebook.com/streeeloi
 
 # Portfolio
 ThetaS: https://theta360.com/users/84707#    
-Panono: https://cloud.panono.com/u/JamsCenter/all/overview   
+Panono: https://cloud.panono.com/u/JamsCenter/all/overview  
+Twitter: https://twitter.com/JamsCenter360    
 Best One: https://www.flickr.com/photos/jamscenter/  
 
 # Good To know
@@ -43,11 +44,6 @@ Orah (live)
 More here: https://www.wareable.com/cameras/best-360-degree-cameras    
 
 
-# Some of my works
-
-Panono: https://cloud.panono.com/u/JamsCenter/all/overview  
-ThetaS: https://theta360.com/users/84707#   
-On Twitter: https://twitter.com/JamsCenter360   
 
 
 
