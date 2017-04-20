@@ -7,8 +7,18 @@ https://www.facebook.com/streeeloi
 
 **/!\ This page is a "Work in progress" draft**
 
+
+
+
 # Past Workshop   
 12th April 2017, MoleenGeek: https://cloud.panono.com/p/D5AoxDeLRZ30   
+# Next Workshop
+3-5th May 2017: https://sphericalphotographyinitiation.eventbrite.com   
+
+# Portfolio
+ThetaS: https://theta360.com/users/84707#    
+Panono: https://cloud.panono.com/u/JamsCenter/all/overview   
+Best One: https://www.flickr.com/photos/jamscenter/  
 
 # Good To know
 What is VR https://goo.gl/84F25y   
