@@ -117,3 +117,6 @@ https://www.youtube.com/watch?v=CFtp1OOKANE
 ## Photoshop Plug-in
 http://www.flamingpear.com/flexify-2.html    
 https://www.google.be/search?q=spherical+panorama+photoshop&ie=utf-8&oe=utf-8&client=firefox-b-ab&gfe_rd=cr&ei=_jT4WOPNHafVXvCtlrAM   
+### Android tool to edit
+modded instaAir app   
+https://youtu.be/6teaUkbAsRo    
