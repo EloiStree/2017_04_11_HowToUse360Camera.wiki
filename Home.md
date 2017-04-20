@@ -117,4 +117,5 @@ https://www.youtube.com/watch?v=CFtp1OOKANE
 ## Photoshop Plug-in
 http://www.flamingpear.com/flexify-2.html    
 https://www.google.be/search?q=spherical+panorama+photoshop&ie=utf-8&oe=utf-8&client=firefox-b-ab&gfe_rd=cr&ei=_jT4WOPNHafVXvCtlrAM   
+http://lists.theta360.guide/t/affordable-program-for-hdr-and-360-editing/859  
 ### Android tool to edit
