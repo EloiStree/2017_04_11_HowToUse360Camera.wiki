@@ -119,5 +119,11 @@ http://www.flamingpear.com/flexify-2.html
 https://www.google.be/search?q=spherical+panorama+photoshop&ie=utf-8&oe=utf-8&client=firefox-b-ab&gfe_rd=cr&ei=_jT4WOPNHafVXvCtlrAM   
 http://lists.theta360.guide/t/affordable-program-for-hdr-and-360-editing/859     
 
+http://wiki.panotools.org/Edit_zenith_and_nadir_in_one_go_with_Adjust_filter
+" Super cubic by Runespans does a nice job on nadir and zenith inside Photoshop.   
+But the very best tools would be Pano2VR and Photoshop.   
+If you want to edit cube faces, PS and Pano2QTVR. It's free on the Garden Gnome website but Windows only."   
+
 https://l.facebook.com/l.php?u=http%3A%2F%2Flists.theta360.guide%2Ft%2Fguide-removing-or-cloning-out-the-tripod-on-a-theta-images-with-photoshop%2F830&h=ATMxYhMp6Ll37xew7db9XjOSFK5ZJogTROwD9sIdX54kj7M7lmSJqJUXnECt8oMukgMr1JMFTMqdlWEgGq0tIqSm79gIm7mLg4nezgKvXnQU8sihPjer&s=1&enc=AZOAesliMzPSovF3vxciuaF81s6MlvEirAp9JeN_nRpskC2KOJl_QyPkKtnEGgchBq3DI55kFO7wQ4ktFWXkJXIC&hc_location=ufi    
 ### Android tool to edit
+
