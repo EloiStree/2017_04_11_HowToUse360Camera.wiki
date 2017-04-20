@@ -35,7 +35,7 @@ HDR : Average of exposure time
 "Focal": Photo Blur
 
 
-#Camera on market
+# Camera on market
 Theta S (wearable)   
 Gear 360 (live, 2k)   
 Panono (16ko)   
