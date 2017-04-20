@@ -112,3 +112,8 @@ Inject Meta Data: https://support.google.com/youtube/answer/6178631?hl=en
 ## Tutorials
 http://fieldguide.gizmodo.com/how-to-shoot-360-degree-photos-with-your-smartphone-1783077083
 https://www.youtube.com/watch?v=CFtp1OOKANE
+
+
+## Photoshop Plug-in
+http://www.flamingpear.com/flexify-2.html    
+https://www.google.be/search?q=spherical+panorama+photoshop&ie=utf-8&oe=utf-8&client=firefox-b-ab&gfe_rd=cr&ei=_jT4WOPNHafVXvCtlrAM   
