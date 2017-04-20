@@ -10,7 +10,7 @@ https://www.facebook.com/streeeloi
 
 
 # Workshop
-## Preview
+## Previous
 12th April 2017, MoleenGeek: https://cloud.panono.com/p/D5AoxDeLRZ30   
 ## Next 
 3-5th May 2017: https://sphericalphotographyinitiation.eventbrite.com   
