@@ -7,7 +7,9 @@ https://www.facebook.com/streeeloi
 
 **/!\ This page is a "Work in progress" draft**
 
-
+# Last project
+BIFFF Virtual visit:   
+http://jams.center/app/bifff/index.html  
 
 # Workshop
 ## Previous
