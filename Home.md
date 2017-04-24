@@ -6,7 +6,7 @@ Best One: https://www.flickr.com/photos/jamscenter/
 
 
 
-
+# Workshop introduction
 This git workshop will give you tips & tricks of how to use a 360 camera as a new user.   
 If you find this useful, help me to improve my work on Patreon:   
 http://www.patreon.com/2AM/   
