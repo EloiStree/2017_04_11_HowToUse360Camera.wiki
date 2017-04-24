@@ -1,3 +1,12 @@
+# Access Photos
+ThetaS: https://theta360.com/users/84707#    
+Panono: https://cloud.panono.com/u/JamsCenter/all/overview  
+Twitter: https://twitter.com/JamsCenter360    
+Best One: https://www.flickr.com/photos/jamscenter/  
+
+
+
+
 This git workshop will give you tips & tricks of how to use a 360 camera as a new user.   
 If you find this useful, help me to improve my work on Patreon:   
 http://www.patreon.com/2AM/   
@@ -16,12 +25,6 @@ http://jams.center/app/bifff/index.html
 12th April 2017, MoleenGeek: https://cloud.panono.com/p/D5AoxDeLRZ30   
 ## Next 
 3-5th May 2017: https://sphericalphotographyinitiation.eventbrite.com   
-
-# Portfolio
-ThetaS: https://theta360.com/users/84707#    
-Panono: https://cloud.panono.com/u/JamsCenter/all/overview  
-Twitter: https://twitter.com/JamsCenter360    
-Best One: https://www.flickr.com/photos/jamscenter/  
 
 # Good To know
 What is VR https://goo.gl/84F25y   
